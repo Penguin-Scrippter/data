@@ -16,7 +16,7 @@ chrome_options.add_argument("--window-size=1920x1080")
  
 #file_path = input("Enter the file path:-  ")
 
-with open("C:\\Users\\ravon\\Desktop\\bsnlalive.txt",'r') as url:
+with open("C:\\Users\\ravon\\Desktop",'r') as url:
     url1 = url.readlines()
     url.close()
 for i in url1:
